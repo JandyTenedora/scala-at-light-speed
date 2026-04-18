@@ -31,4 +31,5 @@ object Basics extends App {
     aLocalValue + 3
   }
 
+  println(aCodeBlock)
 }
