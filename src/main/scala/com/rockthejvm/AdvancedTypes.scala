@@ -86,7 +86,7 @@ object AdvancedTypes extends App {
     functor.map(container)(_ * 2)
 
   println(double(List(1, 2, 3)))
-  println(double(Some(5)))
+  println(double(Option(5)))
 
   // --- Partial functions ---
   val isEven: PartialFunction[Int, String] = {
