@@ -135,6 +135,9 @@ project/plugins/project/
 
 .devcontainer
 
+# Claude Code
+.claude/
+
 # Metals / Bloop (VS Code Scala tooling)
 .metals/
 .bloop/
